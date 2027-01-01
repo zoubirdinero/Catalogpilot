@@ -1,3 +1,7 @@
-streamlit
-
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pandas
+openpyxl
 deep-translator
