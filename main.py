@@ -106,7 +106,7 @@ if st.button("✨ Optimize Product", use_container_width=True):
                 )
 
             except Exception as error:
-    st.error(f"Error: {error}")
+                st.error(f"Error: {error}")
 
 st.divider()
 st.caption("CatalogPilot | Built for Shopify & WooCommerce")
