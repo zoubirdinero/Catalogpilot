@@ -106,10 +106,7 @@ if st.button("✨ Optimize Product", use_container_width=True):
                 )
 
             except Exception as error:
-                st.error(
-                    "Translation service is temporarily unavailable. "
-                    "Please try again later."
-                )
+    st.error(f"Error: {error}")
 
 st.divider()
 st.caption("CatalogPilot | Built for Shopify & WooCommerce")
