@@ -1,7 +1,4 @@
-fastapi
-uvicorn[standard]
-python-multipart
-pydantic
+streamlit
+deep-translator
 pandas
 openpyxl
-deep-translator
